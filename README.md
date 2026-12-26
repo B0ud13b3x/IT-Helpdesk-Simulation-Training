@@ -31,5 +31,5 @@ queues, AD tasks, and troubleshooting under time pressure, closer to real Tier 1
 ## Disclaimer
 
 This repo documents practice work completed on a third-party training simulators, not
-production/employer systems. It reflects applied learning, not professional work experience.
+production/employer systems. It reflects applied learning, not professional work experience.\
 Troubleshooting was done by me in the simulator. Some ticket write-ups were drafted with a local AI from my notes, then reviewed and corrected by me.
